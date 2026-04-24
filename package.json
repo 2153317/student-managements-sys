@@ -1,0 +1,15 @@
+{
+  "name": "student-project-management",
+  "version": "1.0.0",
+  "description": "Student Project Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

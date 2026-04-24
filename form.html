@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Project — ProjectVault</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div class="page-glow"></div>
+<div id="toast-container"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="/" class="navbar-brand">
+    <div class="navbar-logo">PV</div>
+    <span class="navbar-title">Project<span>Vault</span></span>
+  </a>
+  <ul class="navbar-links">
+    <li><a href="/">🏠 Home</a></li>
+    <li><a href="/projects">📁 Projects</a></li>
+    <li><a href="/add-project">➕ Add Project</a></li>
+    <li><a href="/login">🔑 Login</a></li>
+    <li><a href="/signup">📝 Sign Up</a></li>
+    <li><a href="https://muhammad-saad-iqbal.youware.app/" target="_blank" rel="noopener noreferrer">🌐 Portfolio</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main>
+  <div class="container form-page">
+    <div class="form-container">
+
+      <!-- Breadcrumb -->
+      <div style="margin-bottom:1.5rem; font-size:0.82rem; color:var(--text-muted);">
+        <a href="/projects" style="color:var(--text-muted); text-decoration:none;">Projects</a>
+        <span style="margin:0 0.5rem; color:var(--border-light);">›</span>
+        <span id="breadcrumbLabel" style="color:var(--gold);">Add Project</span>
+      </div>
+
+      <div class="form-card">
+        <h1 class="form-title" id="formTitle">Add New Project</h1>
+        <p class="form-subtitle" id="formSubtitle">Fill in the details below to add a new project to the portfolio.</p>
+
+        <form id="projectForm" novalidate>
+
+          <!-- Title -->
+          <div class="form-group">
+            <label class="form-label" for="title">Project Title <span class="req">*</span></label>
+            <input
+              type="text"
+              id="title"
+              class="form-input"
+              placeholder="e.g. Smart Library Management System"
+              maxlength="100"
+              autocomplete="off"
+            />
+            <div class="form-error" id="titleError"></div>
+          </div>
+
+          <!-- Description -->
+          <div class="form-group">
+            <label class="form-label" for="description">Description <span class="req">*</span></label>
+            <textarea
+              id="description"
+              class="form-textarea"
+              placeholder="Describe the project — its purpose, features, and what problem it solves..."
+              maxlength="600"
+              rows="4"
+            ></textarea>
+            <div class="form-error" id="descError"></div>
+            <div class="form-hint">Max 600 characters</div>
+          </div>
+
+          <!-- Tools -->
+          <div class="form-group">
+            <label class="form-label" for="tools">Tools / Technologies <span class="req">*</span></label>
+            <input
+              type="text"
+              id="tools"
+              class="form-input"
+              placeholder="e.g. Node.js, Express, MySQL, HTML, CSS"
+              maxlength="200"
+              autocomplete="off"
+            />
+            <div class="form-error" id="toolsError"></div>
+            <div class="form-hint">Separate multiple tools with commas</div>
+          </div>
+
+          <!-- Student Name -->
+          <div class="form-group">
+            <label class="form-label" for="studentName">Student Name <span class="req">*</span></label>
+            <input
+              type="text"
+              id="studentName"
+              class="form-input"
+              placeholder="e.g. Aisha Khan"
+              maxlength="80"
+              autocomplete="off"
+            />
+            <div class="form-error" id="nameError"></div>
+          </div>
+
+          <!-- GitHub Link -->
+          <div class="form-group">
+            <label class="form-label" for="githubLink">GitHub / Project Link <span style="color:var(--text-muted); font-weight:400;">(Optional)</span></label>
+            <input
+              type="url"
+              id="githubLink"
+              class="form-input"
+              placeholder="https://github.com/username/repo"
+              autocomplete="off"
+            />
+          </div>
+
+          <!-- Status -->
+          <div class="form-group">
+            <label class="form-label" for="status">Project Status</label>
+            <select id="status" class="form-select">
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+              <option value="Planning">Planning</option>
+            </select>
+          </div>
+
+          <!-- Actions -->
+          <div class="form-actions">
+            <a href="/projects" class="btn btn-secondary">← Cancel</a>
+            <button type="submit" class="btn btn-primary" id="submitBtn">➕ Add Project</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Developed By Muhammad Saad Iqbal &nbsp;|&nbsp; <a href="https://muhammad-saad-iqbal.youware.app/" target="_blank" rel="noopener noreferrer" style="color: var(--gold); text-decoration: underline; font-weight: bold;">Portfolio Link</a> &nbsp;|&nbsp; <span style="color:var(--danger)">♥</span> No CDN, No Frameworks, Just Code</p>
+</footer>
+
+<script src="/js/nav.js"></script>
+<script src="/js/toast.js"></script>
+<script src="/js/form.js"></script>
+<script>
+  // Update page title/breadcrumb for edit mode
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('id')) {
+    document.title = 'Edit Project — ProjectVault';
+    const bc = document.getElementById('breadcrumbLabel');
+    if (bc) bc.textContent = 'Edit Project';
+  }
+</script>
+</body>
+</html>

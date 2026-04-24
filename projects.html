@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — ProjectVault</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div class="page-glow"></div>
+<div id="toast-container"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="/" class="navbar-brand">
+    <div class="navbar-logo">PV</div>
+    <span class="navbar-title">Project<span>Vault</span></span>
+  </a>
+  <ul class="navbar-links">
+    <li><a href="/">🏠 Home</a></li>
+    <li><a href="/projects">📁 Projects</a></li>
+    <li><a href="/add-project">➕ Add Project</a></li>
+    <li><a href="/login">🔑 Login</a></li>
+    <li><a href="/signup">📝 Sign Up</a></li>
+    <li><a href="https://muhammad-saad-iqbal.youware.app/" target="_blank" rel="noopener noreferrer">🌐 Portfolio</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main>
+  <div class="container">
+    <!-- Page Header -->
+    <div class="projects-header">
+      <div>
+        <div class="section-eyebrow">Portfolio</div>
+        <h1 class="section-title">All Projects</h1>
+        <p class="section-desc" style="margin-top:0.4rem;">
+          <span id="projectCount" style="color:var(--gold); font-weight:600;">Loading...</span>
+        </p>
+      </div>
+      <a href="/add-project" class="btn btn-primary">➕ Add Project</a>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search by title, student, or technology..."
+        />
+      </div>
+      <select id="statusFilter" class="filter-select">
+        <option value="">All Statuses</option>
+        <option value="Completed">Completed</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Planning">Planning</option>
+      </select>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+</main>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal-overlay" id="deleteModal">
+  <div class="modal">
+    <div class="modal-icon">🗑️</div>
+    <h2 class="modal-title">Delete Project?</h2>
+    <p class="modal-desc">
+      Are you sure you want to delete
+      <strong id="deleteProjectName" style="color:var(--gold);"></strong>?
+      This action cannot be undone.
+    </p>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" id="modalCancel">Cancel</button>
+      <button class="btn btn-danger" id="modalConfirm">Delete</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Developed By Muhammad Saad Iqbal &nbsp;|&nbsp; <a href="https://muhammad-saad-iqbal.youware.app/" target="_blank" rel="noopener noreferrer" style="color: var(--gold); text-decoration: underline; font-weight: bold;">Portfolio Link</a> &nbsp;|&nbsp; <span style="color:var(--danger)">♥</span> No CDN, No Frameworks, Just Code</p>
+</footer>
+
+<script src="/js/nav.js"></script>
+<script src="/js/toast.js"></script>
+<script src="/js/vanilla-tilt.js"></script>
+<script src="/js/projects.js"></script>
+</body>
+</html>

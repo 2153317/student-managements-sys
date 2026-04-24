@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo001",
+    "title": "Smart Library System",
+    "description": "A full-stack web application for managing library books, member registrations, and automated due-date reminders via email notifications.",
+    "tools": "Node.js, Express, MySQL, HTML, CSS",
+    "studentName": "Aisha Khan",
+    "githubLink": "https://github.com",
+    "status": "Completed",
+    "createdAt": "2024-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "demo002",
+    "title": "Campus Event Portal",
+    "description": "A platform where students can discover, register for, and manage campus events. Features a real-time seat tracker and calendar integration.",
+    "tools": "React, Firebase, Tailwind CSS",
+    "studentName": "Omar Siddiqui",
+    "githubLink": "https://github.com",
+    "status": "In Progress",
+    "createdAt": "2024-02-20T09:30:00.000Z"
+  },
+  {
+    "id": "demo003",
+    "title": "AI Study Planner",
+    "description": "An intelligent study schedule generator that creates personalized study plans based on exam dates, subject difficulty, and student availability.",
+    "tools": "Python, Flask, OpenAI API, JavaScript",
+    "studentName": "  Muhammad Saad Iqbal",
+    "githubLink": "",
+    "status": "Planning",
+    "createdAt": "2024-03-05T14:00:00.000Z"
+  }
+]

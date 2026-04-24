@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProjectVault — Student Project Management</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div class="page-glow"></div>
+<div id="toast-container"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="/" class="navbar-brand">
+    <div class="navbar-logo">PV</div>
+    <span class="navbar-title">Project<span>Vault</span></span>
+  </a>
+  <ul class="navbar-links">
+    <li><a href="/">🏠 Home</a></li>
+    <li><a href="/projects">📁 Projects</a></li>
+    <li><a href="/add-project">➕ Add Project</a></li>
+    <li><a href="/login">🔑 Login</a></li>
+    <li><a href="/signup">📝 Sign Up</a></li>
+    <li><a href="https://muhammad-saad-iqbal.youware.app/" target="_blank" rel="noopener noreferrer">🌐 Portfolio</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">Student Portfolio System</div>
+        <h1 class="hero-heading">
+          Manage Your Academic
+          <span class="accent">Projects with Precision</span>
+        </h1>
+        <p class="hero-sub">
+          A professional hub for students to document, track, and showcase their development projects — organized, searchable, and always at your fingertips.
+        </p>
+        <div class="hero-actions">
+          <a href="/projects" class="btn btn-primary btn-lg">📁 View Projects</a>
+          <a href="/add-project" class="btn btn-secondary btn-lg">➕ Add Project</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-stack" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+          <div class="stack-card">
+            <div class="stack-card-tag">Completed</div>
+            <div class="stack-card-title">Smart Library System</div>
+            <div class="stack-card-desc">Full-stack web application for managing library books and members.</div>
+          </div>
+          <div class="stack-card">
+            <div class="stack-card-tag">In Progress</div>
+            <div class="stack-card-title">Campus Event Portal</div>
+            <div class="stack-card-desc">Real-time platform for discovering and registering campus events.</div>
+          </div>
+          <div class="stack-card">
+            <div class="stack-card-tag">Planning</div>
+            <div class="stack-card-title">AI Study Planner</div>
+            <div class="stack-card-desc">Intelligent study schedule generator with personalized plans.</div>
+            <div class="stack-card-footer">
+              <div class="avatar">ZA</div>
+              <span class="avatar-name">Zara Ahmed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section-sm" style="position:relative;z-index:1;">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" id="statProjects">—</div>
+          <div class="stat-label">Projects Tracked</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="statStudents">—</div>
+          <div class="stat-label">Student Authors</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="statCompleted">—</div>
+          <div class="stat-label">Completed</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" style="position:relative;z-index:1;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Why ProjectVault</div>
+        <h2 class="section-title">Everything You Need to<br>Track Student Work</h2>
+        <p class="section-desc">From adding a new project to updating milestones — all in one clean, responsive interface.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1" style="animation-delay:0.1s">
+          <div class="feature-icon">📋</div>
+          <div class="feature-title">Full CRUD Operations</div>
+          <p class="feature-desc">Create, read, update, and delete projects with a clean REST API powering every action behind the scenes.</p>
+        </div>
+        <div class="feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1" style="animation-delay:0.2s">
+          <div class="feature-icon">🔍</div>
+          <div class="feature-title">Search & Filter</div>
+          <p class="feature-desc">Instantly search by title, student, or tech stack. Filter by project status to find exactly what you need.</p>
+        </div>
+        <div class="feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1" style="animation-delay:0.3s">
+          <div class="feature-icon">🧩</div>
+          <div class="feature-title">Tech Stack Tags</div>
+          <p class="feature-desc">Each project displays its technologies as neat tags — making it easy to browse by tools at a glance.</p>
+        </div>
+        <div class="feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1" style="animation-delay:0.4s">
+          <div class="feature-icon">💾</div>
+          <div class="feature-title">JSON Persistence</div>
+          <p class="feature-desc">Projects are saved to a local JSON file — no database setup needed. Perfect for student and learning environments.</p>
+        </div>
+        <div class="feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1" style="animation-delay:0.5s">
+          <div class="feature-icon">📱</div>
+          <div class="feature-title">Fully Responsive</div>
+          <p class="feature-desc">Designed mobile-first. Works beautifully on phones, tablets, and desktops without any external UI frameworks.</p>
+        </div>
+        <div class="feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1" style="animation-delay:0.6s">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-title">Vanilla Fetch API</div>
+          <p class="feature-desc">Pure JavaScript with the Fetch API for all backend communication — no libraries, no bloat, just clean code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="position:relative;z-index:1; padding-top:0;">
+    <div class="container">
+      <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:3rem; text-align:center; position:relative; overflow:hidden;">
+        <div style="position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:400px;height:300px;background:radial-gradient(circle,rgba(201,168,76,0.08) 0%,transparent 70%);pointer-events:none;"></div>
+        <div class="section-eyebrow">Get Started</div>
+        <h2 class="section-title" style="margin-bottom:1rem;">Ready to Add Your First Project?</h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;max-width:420px;margin-left:auto;margin-right:auto;line-height:1.7;">
+          Fill out a simple form and your project will appear in the portfolio instantly. Editing and deleting is just as easy.
+        </p>
+        <a href="/add-project" class="btn btn-primary btn-lg">➕ Add a Project</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Developed By Muhammad Saad Iqbal &nbsp;|&nbsp; <a href="https://muhammad-saad-iqbal.youware.app/" target="_blank" rel="noopener noreferrer" style="color: var(--gold); text-decoration: underline; font-weight: bold;">Portfolio Link</a> &nbsp;|&nbsp; <span>♥</span> No CDN, No Frameworks, Just Code</p>
+</footer>
+
+<script src="/js/nav.js"></script>
+<script src="/js/toast.js"></script>
+<script src="/js/vanilla-tilt.js"></script>
+<script>
+  // Load live stats
+  fetch('/api/projects')
+    .then(r => r.json())
+    .then(data => {
+      if (!data.success) return;
+      const ps = data.data;
+      document.getElementById('statProjects').textContent = ps.length;
+      const uniqueStudents = new Set(ps.map(p => p.studentName)).size;
+      document.getElementById('statStudents').textContent = uniqueStudents;
+      const completed = ps.filter(p => p.status === 'Completed').length;
+      document.getElementById('statCompleted').textContent = completed;
+    })
+    .catch(() => {
+      ['statProjects','statStudents','statCompleted'].forEach(id => {
+        document.getElementById(id).textContent = '?';
+      });
+    });
+</script>
+</body>
+</html>
